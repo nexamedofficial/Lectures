@@ -1,0 +1,27 @@
+cholera-chapter-03.mp4
+Tropical Medicine · Chapter 03 · Cholera
+
+MASTER
+duration 871.76 s · 26151 frames · 1080x1920 · 30 fps · h264 (yuv420p) + aac 48 kHz mono
+md5 2a6ce962b7a39a585b91997e3ad5910e · 39,428,508 bytes
+
+JOIN CHECK (three parts, concat demuxer with -c copy, as I verified here)
+duration 871.78 s · 26151 frames · join md5 afac031381068a5bef486acbcac4a1f5 · 39,428,536 bytes
+Frame count and duration are the check; a correct join is frame-identical to the master but not byte-identical.
+
+SECTION STARTS
+00:00.00  s01  Introduction · المقدمة
+01:16.43  s02  What cholera is · يعني إيه Cholera
+02:33.57  s03  Clinical picture · الـ Clinical Picture
+03:55.63  s04  Case definition and complications · الـ Case Definition والـ Complications
+05:13.87  s05  Diagnosis · التشخيص
+06:11.10  s06  Treatment: fluids · الـ Treatment: الـ Fluids
+07:41.27  s07  Antibiotics · الـ Antibiotics
+08:41.13  s08  Prevention and vaccines · الوقاية والـ Vaccines
+09:59.57  s09  Summary · الخلاصة
+10:50.43  s10  Answers · حل الأسئلة
+
+QUESTION CARDS (case and four options أ ب ج د; answers only in s10)
+03:43.32  Q1
+07:29.04  Q2
+09:47.22  Q3

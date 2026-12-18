@@ -1,0 +1,24 @@
+tetanus-botulism-chapter-04.mp4
+Tropical Medicine · Chapter 04 · Tetanus & Botulism
+
+MASTER
+duration 1139.24 s · 34176 frames · 1080x1920 · 30 fps · h264 (yuv420p) + aac 48 kHz mono
+md5 af2466e663110f304e1b964bdc84b059 · 50,685,144 bytes
+
+SECTION STARTS
+00:00.00  s01  Introduction · المقدمة
+01:09.27  s02  What tetanus is · يعني إيه Tetanus
+02:17.60  s03  Forms of tetanus · أشكال الـ Tetanus
+05:29.03  s04  Diagnosis and differential · التشخيص والـ Differential
+06:51.67  s05  Treating tetanus · علاج الـ Tetanus
+08:13.90  s06  Prevention · الوقاية
+09:37.93  s07  Botulism
+11:27.40  s08  Treating botulism · علاج الـ Botulism
+12:10.63  s09  Summary · الخلاصة
+13:01.83  s10  Answers · حل الأسئلة
+
+QUESTION CARDS (case and four options أ ب ج د; answers only in s10)
+05:16.61  Q1
+06:39.20  Q2
+09:25.55  Q3
+11:14.97  Q4

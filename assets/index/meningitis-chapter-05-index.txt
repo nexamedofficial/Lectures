@@ -1,0 +1,24 @@
+meningitis-chapter-05.mp4
+Tropical Medicine · Chapter 05 · Meningitis
+
+MASTER
+duration 1035.13 s · 31054 frames · 1080x1920 · 30 fps · h264 (yuv420p) + aac 48 kHz mono
+md5 26b91d3f829ba81b714efabcdb965e23 · 44,308,499 bytes
+
+SECTION STARTS
+00:00.00  s01  Introduction · المقدمة
+01:04.67  s02  Definition and types · التعريف والأنواع
+02:12.20  s03  Clinical presentation · Clinical Presentation
+04:01.87  s04  Examination and rashes · Examination و Rashes
+05:28.50  s05  Complications · Complications
+06:35.07  s06  Diagnosis and CSF · التشخيص و CSF
+08:21.60  s07  Treatment · Treatment
+10:13.80  s08  Prevention · الوقاية
+11:10.33  s09  Summary · الخلاصة
+11:54.33  s10  Answers · حل الأسئلة
+
+QUESTION CARDS (case and four options أ ب ج د; answers only in s10)
+03:49.84  Q1
+05:16.38  Q2
+08:09.32  Q3
+10:01.11  Q4

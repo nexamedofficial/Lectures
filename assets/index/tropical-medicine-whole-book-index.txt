@@ -1,0 +1,117 @@
+tropical-medicine-whole-book.mp4
+NEXAMED · Tropical Medicine · chapters 03-08, one film
+
+TOTAL
+duration 91:22.37 · 164467 frames · 1080x1920 · 30 fps · h264 (yuv420p) + aac 48 kHz mono
+md5 fa8a06a5b2ace8fea9371d8af99ee419 · 237,967,807 bytes
+
+
+MASTERS THIS FILM WAS BUILT FROM
+ch03 cholera-chapter-03.mp4        md5 2a6ce962b7a39a585b91997e3ad5910e   (no pen fix, deliberate: published, not re-cut)
+ch04 tetanus-botulism-chapter-04.mp4 md5 af2466e663110f304e1b964bdc84b059   (no pen fix, deliberate: published, not re-cut)
+ch05 meningitis-chapter-05.mp4      md5 26b91d3f829ba81b714efabcdb965e23
+ch06 brucellosis-chapter-06.mp4     md5 41a9ae1342b40adbb4282e5d95c4ea1f
+ch07 shigellosis-chapter-07.mp4     md5 f7e3e2bd23cedf72189f2ef25f86c0f2
+ch08 campylobacter-chapter-08.mp4   md5 cf07386e704398d70e4278f71e96a357
+
+
+PARTS FOR HOSTING (the film is one continuous 5482.39 s piece; these are cuts at chapter starts,
+each under the 100 MB single-file limit; all times in this index stay absolute into the whole film,
+so a row is resolved by finding the part whose window contains it and subtracting that part start)
+part 1  00:00.00 to 33:31.00  chapters 03 and 04  90,112,324 bytes  md5 0278851b31a7e77bad33cb315ddedf7d
+part 2  33:31.00 to 01:04:15.53  chapters 05 and 06  82,679,532 bytes  md5 2061f1295d3dc16be2860d182db0d0f7
+part 3  01:04:15.53 to 01:31:22.37  chapters 07 and 08  65,178,667 bytes  md5 16a92db1306c41d1e3419d087d65aa09
+
+CHAPTER AND SECTION STARTS (times into the whole film)
+
+=== Tropical Medicine · Chapter 03 · Cholera   starts 00:00.00   (871.76 s)
+00:00.00  ch03 s01  Introduction · المقدمة
+01:16.43  ch03 s02  What cholera is · يعني إيه Cholera
+02:33.57  ch03 s03  Clinical picture · الـ Clinical Picture
+03:43.32  ch03 Q1
+03:55.63  ch03 s04  Case definition and complications · الـ Case Definition والـ Complications
+05:13.87  ch03 s05  Diagnosis · التشخيص
+06:11.10  ch03 s06  Treatment: fluids · الـ Treatment: الـ Fluids
+07:29.04  ch03 Q2
+07:41.27  ch03 s07  Antibiotics · الـ Antibiotics
+08:41.13  ch03 s08  Prevention and vaccines · الوقاية والـ Vaccines
+09:47.22  ch03 Q3
+09:59.57  ch03 s09  Summary · الخلاصة
+10:50.43  ch03 s10  Answers · حل الأسئلة
+
+=== Tropical Medicine · Chapter 04 · Tetanus & Botulism   starts 14:31.76   (1139.24 s)
+14:31.76  ch04 s01  Introduction · المقدمة
+15:41.03  ch04 s02  What tetanus is · يعني إيه Tetanus
+16:49.36  ch04 s03  Forms of tetanus · أشكال الـ Tetanus
+19:48.37  ch04 Q1
+20:00.79  ch04 s04  Diagnosis and differential · التشخيص والـ Differential
+21:10.96  ch04 Q2
+21:23.43  ch04 s05  Treating tetanus · علاج الـ Tetanus
+22:45.66  ch04 s06  Prevention · الوقاية
+23:57.31  ch04 Q3
+24:09.69  ch04 s07  Botulism
+25:46.73  ch04 Q4
+25:59.16  ch04 s08  Treating botulism · علاج الـ Botulism
+26:42.39  ch04 s09  Summary · الخلاصة
+27:33.59  ch04 s10  Answers · حل الأسئلة
+
+=== Tropical Medicine · Chapter 05 · Meningitis   starts 33:31.00   (1035.13 s)
+33:31.00  ch05 s01  Introduction · المقدمة
+34:35.67  ch05 s02  Definition and types · التعريف والأنواع
+35:43.20  ch05 s03  Clinical presentation · Clinical Presentation
+37:20.84  ch05 Q1
+37:32.87  ch05 s04  Examination and rashes · Examination و Rashes
+38:47.38  ch05 Q2
+38:59.50  ch05 s05  Complications · Complications
+40:06.07  ch05 s06  Diagnosis and CSF · التشخيص و CSF
+41:40.32  ch05 Q3
+41:52.60  ch05 s07  Treatment · Treatment
+43:32.11  ch05 Q4
+43:44.80  ch05 s08  Prevention · الوقاية
+44:41.33  ch05 s09  Summary · الخلاصة
+45:25.33  ch05 s10  Answers · حل الأسئلة
+
+=== Tropical Medicine · Chapter 06 · Brucellosis   starts 50:46.13   (844.40 s)
+50:46.13  ch06 s01  Introduction · المقدمة
+51:55.40  ch06 s02  Definition and types · التعريف والأنواع
+53:11.00  ch06 Q1
+53:24.46  ch06 s03  Mode of infection · طرق العدوى
+54:17.23  ch06 s04  Clinical picture · الصورة السريرية
+55:14.00  ch06 s05  Focal disease · Focal Disease
+56:35.12  ch06 Q2
+56:47.16  ch06 s06  Diagnosis · التشخيص
+57:57.20  ch06 s07  Treatment · العلاج
+59:09.19  ch06 Q3
+59:21.43  ch06 s08  Prevention · الوقاية
+60:08.76  ch06 s09  Summary · الخلاصة
+60:56.76  ch06 s10  Answers · حل الأسئلة
+
+=== Tropical Medicine · Chapter 07 · Shigellosis   starts 64:50.53   (745.70 s)
+64:50.53  ch07 s01  Introduction · المقدمة
+65:49.33  ch07 s02  Definition · التعريف
+66:46.56  ch07 s03  Clinical picture · الصورة السريرية
+67:52.25  ch07 Q1
+68:04.30  ch07 s04  Diagnosis · التشخيص
+68:53.30  ch07 s05  Intestinal complications · Complications اللي في الأمعاء
+69:42.33  ch07 s06  Extra-intestinal complications · Complications اللي برّا الأمعاء
+70:38.41  ch07 Q2
+70:50.40  ch07 s07  Treatment · العلاج
+71:42.66  ch07 s08  The trap · الفخ
+72:31.53  ch07 Q3
+72:43.86  ch07 s09  Summary · الخلاصة
+73:26.83  ch07 s10  Answers · حل الأسئلة
+
+=== Tropical Medicine · Chapter 08 · Campylobacter   starts 77:16.23   (846.13 s)
+77:16.23  ch08 s01  Introduction · المقدمة
+78:16.40  ch08 s02  Definition and transmission · التعريف والانتقال
+79:30.76  ch08 s03  Clinical picture · الصورة السريرية
+80:31.60  ch08 s04  Extra-intestinal و High-Risk Groups · Extra-intestinal و High-Risk Groups
+81:36.56  ch08 s05  Diagnosis · التشخيص
+83:04.56  ch08 Q1
+83:18.00  ch08 s06  Treatment · العلاج
+84:36.11  ch08 Q2
+84:48.13  ch08 s07  Complications · Complications
+85:52.89  ch08 Q3
+86:05.06  ch08 s08  Prevention · الوقاية
+87:01.60  ch08 s09  Summary · الخلاصة
+87:51.20  ch08 s10  Answers · حل الأسئلة

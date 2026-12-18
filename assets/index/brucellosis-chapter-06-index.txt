@@ -1,0 +1,26 @@
+brucellosis-chapter-06.mp4
+Tropical Medicine · Chapter 06 · Brucellosis
+
+MASTER
+duration 844.40 s · 25332 frames · 1080x1920 · 30 fps · h264 (yuv420p) + aac 48 kHz mono
+md5 41a9ae1342b40adbb4282e5d95c4ea1f · 38,372,381 bytes
+
+JOIN CHECK (two parts, concat demuxer with -c copy)
+duration 844.42 s · 25332 frames · join md5 53d087519d4bfd6f7d3043ec7cfcd9f0 · 38,372,397 bytes
+
+SECTION STARTS
+00:00.00  s01  Introduction · المقدمة
+01:09.27  s02  Definition and types · التعريف والأنواع
+02:38.33  s03  Mode of infection · طرق العدوى
+03:31.10  s04  Clinical picture · الصورة السريرية
+04:27.87  s05  Focal disease · Focal Disease
+06:01.03  s06  Diagnosis · التشخيص
+07:11.07  s07  Treatment · العلاج
+08:35.30  s08  Prevention · الوقاية
+09:22.63  s09  Summary · الخلاصة
+10:10.63  s10  Answers · حل الأسئلة
+
+QUESTION CARDS (case and four options أ ب ج د; answers only in s10)
+02:24.87  Q1
+05:48.99  Q2
+08:23.06  Q3

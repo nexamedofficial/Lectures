@@ -1,0 +1,26 @@
+shigellosis-chapter-07.mp4
+Tropical Medicine · Chapter 07 · Shigellosis
+
+MASTER
+duration 745.68 s · 22370 frames · 1080x1920 · 30 fps · h264 (yuv420p) + aac 48 kHz mono
+md5 f7e3e2bd23cedf72189f2ef25f86c0f2 · 32,501,600 bytes
+
+JOIN CHECK (two parts, concat demuxer with -c copy)
+duration 745.72 s · 22370 frames · join md5 5cf1c02dbcc7d67753d007582264fed5 · 32,501,616 bytes
+
+SECTION STARTS
+00:00.00  s01  Introduction · المقدمة
+00:58.80  s02  Definition · التعريف
+01:56.03  s03  Clinical picture · الصورة السريرية
+03:13.77  s04  Diagnosis · التشخيص
+04:02.77  s05  Intestinal complications · Complications اللي في الأمعاء
+04:51.80  s06  Extra-intestinal complications · Complications اللي برّا الأمعاء
+05:59.87  s07  Treatment · العلاج
+06:52.13  s08  The trap · الفخ
+07:53.33  s09  Summary · الخلاصة
+08:36.30  s10  Answers · حل الأسئلة
+
+QUESTION CARDS (case and four options أ ب ج د; answers only in s10)
+03:01.72  Q1
+05:47.88  Q2
+07:41.00  Q3

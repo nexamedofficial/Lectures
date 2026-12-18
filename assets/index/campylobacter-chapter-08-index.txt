@@ -1,0 +1,26 @@
+campylobacter-chapter-08.mp4
+Tropical Medicine · Chapter 08 · Campylobacter
+
+MASTER
+duration 846.13 s · 25384 frames · 1080x1920 · 30 fps · h264 (yuv420p) + aac 48 kHz mono
+md5 cf07386e704398d70e4278f71e96a357 · 32,678,411 bytes
+
+JOIN CHECK (two parts, concat demuxer with -c copy)
+duration 846.13 s · 25384 frames · join md5 6dbb2b82429ab0d2bdfd015e53549350 · 32,678,427 bytes
+
+SECTION STARTS
+00:00.00  s01  Introduction · المقدمة
+01:00.17  s02  Definition and transmission · التعريف والانتقال
+02:14.53  s03  Clinical picture · الصورة السريرية
+03:15.37  s04  Extra-intestinal و High-Risk Groups · Extra-intestinal و High-Risk Groups
+04:20.33  s05  Diagnosis · التشخيص
+06:01.77  s06  Treatment · العلاج
+07:31.90  s07  Complications · Complications
+08:48.83  s08  Prevention · الوقاية
+09:45.37  s09  Summary · الخلاصة
+10:34.97  s10  Answers · حل الأسئلة
+
+QUESTION CARDS (case and four options أ ب ج د; answers only in s10)
+05:48.33  Q1
+07:19.88  Q2
+08:36.66  Q3
